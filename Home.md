@@ -6,7 +6,8 @@ Welcome to the ICP_1_ASSIGNMENT wiki!
 * ClassId         :28
 
 1. Create GitHub Account
-![](C:\Users\Bhave\Pictures\Screenshots\Screenshot (12).png)
+
+
 
 
 
