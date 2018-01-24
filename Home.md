@@ -65,3 +65,14 @@ Welcome to the ICP_1_ASSIGNMENT wiki!
 
 **16.Node, NPM, Ionic Installations**
 ![nodenpmionic](https://github.com/vp5dt/ICP_1_ASSIGNMENT/blob/master/documentation/nodenpmionic.png)
+
+
+GitHub Link:  [github](https://github.com/vp5dt/ICP_1_ASSIGNMENT)
+
+
+Wiki Link:   [wiki](https://github.com/vp5dt/ICP_1_ASSIGNMENT/wiki)
+
+
+Technical Partner GitHub Link:    [GitHub](https://github.com/sunnyvineethreddy/ICP1)
+
+Technical Partner Wiki Link:     [wiki](https://github.com/sunnyvineethreddy/ICP1/wiki)
